@@ -1,4 +1,4 @@
-# 🚚 SmartChain — AI-Powered Supply Chain & Delivery Optimization Platform
+# 🚚 RoutePilot — AI-Powered Supply Chain & Delivery Optimization Platform
 
 > Solving real-world logistics problems faced by companies like Amazon — delivery delays, inefficient routing, and high logistics costs.
 
